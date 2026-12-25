@@ -2,7 +2,7 @@
   "repo": "smilinTux/skcapstone",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skcapstone --out docs-manifest.json",
   "docs": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "name": "ARCHITECTURE.md",
-      "title": "SKCapstone Architecture"
+      "title": "ARCHITECTURE"
     },
     {
       "name": "ATLAS_ACTION_LEDGER.md",
@@ -19,7 +19,7 @@
     },
     {
       "name": "ATLAS_CONSTITUTION.md",
-      "title": "The Atlas Constitution"
+      "title": "ATLAS CONSTITUTION"
     },
     {
       "name": "ATLAS_EXECUTION_SAFETY.md",
@@ -35,7 +35,7 @@
     },
     {
       "name": "CMDB_SCHEDULED_RECONCILE.md",
-      "title": "Scheduled CMDB reconciliation"
+      "title": "CMDB SCHEDULED RECONCILE"
     },
     {
       "name": "COORD_AGENT_GUIDE.md",
@@ -43,11 +43,11 @@
     },
     {
       "name": "COORD_DAG_DESIGN.md",
-      "title": "COORD DAG: Design and Rollout Plan"
+      "title": "COORD DAG DESIGN"
     },
     {
       "name": "CUSTOM_AGENT.md",
-      "title": "Creating Your Own Agent from the Lumina Template"
+      "title": "CUSTOM AGENT"
     },
     {
       "name": "DEPLOY.md",
@@ -59,7 +59,7 @@
     },
     {
       "name": "GETTING_STARTED.md",
-      "title": "Getting Started with SKCapstone"
+      "title": "GETTING STARTED"
     },
     {
       "name": "HOUSEKEEPING.md",
@@ -67,23 +67,23 @@
     },
     {
       "name": "LIGHTWEIGHT_AGENTS.md",
-      "title": "Lightweight Fleet Agents"
+      "title": "LIGHTWEIGHT AGENTS"
     },
     {
       "name": "MCP_TOPOLOGY.md",
-      "title": "SK MCP topology"
+      "title": "MCP TOPOLOGY"
     },
     {
       "name": "OPERATOR_FACET.md",
-      "title": "The Operator Facet: how every subapp plugs into Atlas"
+      "title": "OPERATOR FACET"
     },
     {
       "name": "OPERATOR_PLANE_MIGRATION.md",
-      "title": "Operator-plane migration: spec.cli to skoperator.remote/v1"
+      "title": "OPERATOR PLANE MIGRATION"
     },
     {
       "name": "OPERATOR_PLANE_REMOTE_STANDARD.md",
-      "title": "Operator-plane remote transport standard (skoperator.remote/v1)"
+      "title": "OPERATOR PLANE REMOTE STANDARD"
     },
     {
       "name": "OPERATOR_SEAT.md",
@@ -95,19 +95,19 @@
     },
     {
       "name": "POST_RESUME_SELFTEST.md",
-      "title": "Post-Resume Self-Test"
+      "title": "POST RESUME SELFTEST"
     },
     {
       "name": "PUBSUB.md",
-      "title": "Pub/sub retention"
+      "title": "PUBSUB"
     },
     {
       "name": "QUALIFICATION.md",
-      "title": "Qualification evidence"
+      "title": "QUALIFICATION"
     },
     {
       "name": "QUICKSTART.md",
-      "title": "SKCapstone Quickstart"
+      "title": "QUICKSTART"
     },
     {
       "name": "RELEASING.md",
@@ -119,23 +119,23 @@
     },
     {
       "name": "SKJOULE_ARCHITECTURE.md",
-      "title": "SKJoule Architecture Diagrams"
+      "title": "SKJOULE ARCHITECTURE"
     },
     {
       "name": "SOUL_SWAPPER.md",
-      "title": "Soul Swapper System -- The Definitive Guide"
+      "title": "SOUL SWAPPER"
     },
     {
       "name": "SOVEREIGN_SINGULARITY.md",
-      "title": "Sovereign Singularity Protocol"
+      "title": "SOVEREIGN SINGULARITY"
     },
     {
       "name": "TOKEN_SYSTEM.md",
-      "title": "SKCapstone Token System"
+      "title": "TOKEN SYSTEM"
     },
     {
       "name": "TRUSTEE_OPERATIONS.md",
-      "title": "Trustee Operations Manual"
+      "title": "TRUSTEE OPERATIONS"
     },
     {
       "name": "atlas-observation-contract.md",
@@ -147,7 +147,7 @@
     },
     {
       "name": "ci-throughput.md",
-      "title": "Governed CI throughput"
+      "title": "Ci Throughput"
     },
     {
       "name": "cursor-lane.md",
@@ -155,19 +155,19 @@
     },
     {
       "name": "hammertime-audit.md",
-      "title": "hammerTime Audit — Backport Analysis"
+      "title": "Hammertime Audit"
     },
     {
       "name": "itil-conflict-free-persistence.md",
-      "title": "Current coordination write boundary"
+      "title": "Itil Conflict Free Persistence"
     },
     {
       "name": "presence-loop.md",
-      "title": "PRES-6: proactive presence loop"
+      "title": "Presence Loop"
     },
     {
       "name": "projection-read-inventory.md",
-      "title": "Projection Read Inventory (card A5.1)"
+      "title": "Projection Read Inventory"
     },
     {
       "name": "service-readiness.md",
@@ -175,11 +175,11 @@
     },
     {
       "name": "sk-integration-HANDOFF.md",
-      "title": "sk* ⇄ skcapstone Integration — Orchestration Handoff"
+      "title": "Sk Integration HANDOFF"
     },
     {
       "name": "skrsi-runtime-handoffs.md",
-      "title": "SKRSI runtime handoffs"
+      "title": "Skrsi Runtime Handoffs"
     },
     {
       "name": "skscheduler.md",
